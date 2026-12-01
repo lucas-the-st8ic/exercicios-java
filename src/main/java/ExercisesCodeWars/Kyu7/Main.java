@@ -1,8 +1,25 @@
 void main(String[] args) {
-    rowSumOddNumbers(2);
+    /*rowSumOddNumbers(2);
     rowSumOddNumbers(3);
-    rowSumOddNumbers(25);
+    rowSumOddNumbers(25);*/
+
+    System.out.println(minSum(new int[]{12, 6, 10, 26, 3, 24}));
 }
+
+
+
+public static int minSum(int[] passed) {
+
+    System.out.println(Arrays.toString(passed));
+
+    Arrays.sort(passed);
+
+    // Imprime os elementos formatados: [3, 6, 10, 12, 24, 26]
+    System.out.println(Arrays.toString(passed));
+
+    return 0;
+}
+
 
 public static int rowSumOddNumbers(int n) {
     System.out.println("=== Calculando para a linha n = " + n + " ===");
